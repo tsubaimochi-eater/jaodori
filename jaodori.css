@@ -296,6 +296,7 @@ button {
     justify-content: center;
 
     margin: 0;
+    padding: 30px;
     
 }
 
@@ -321,6 +322,7 @@ button {
 
 .footer-mapinfo {
     width: 40%;
+    padding-left: 30px;
 
 
     
